@@ -9,7 +9,7 @@ import {
     CMASK_UPPER_ALPHA_A_Z,
     CMASK_ASCII_WHITESPACE,
     CMASK_ASCII
-} from "rain-string-0.3.11/src/lib/parse/LibParseCMask.sol";
+} from "rain-string-0.3.12/src/lib/parse/LibParseCMask.sol";
 
 /// @dev Mask for the 5 bit length from V3 IntOrAString.
 /// 0x1f = 00011111
